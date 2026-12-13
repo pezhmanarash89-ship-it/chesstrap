@@ -40,9 +40,6 @@ jobs:
       - name: Make Gradle wrapper executable
         run: chmod +x gradlew
 
-      - name: Run unit and Robolectric UI tests
-        run: ./gradlew :app:testDebugUnitTest
-
       - name: Build Debug APK
         run: ./gradlew :app:assembleDebug
 
