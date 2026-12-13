@@ -1,0 +1,6 @@
+{
+  "name": "Chess Academy",
+  "description": "Offline bilingual Persian/English chess education app with interactive chessboard, 50+ openings, 100+ traps, quizzes, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
